@@ -1,0 +1,7 @@
+# colcon 빌드 결과
+build/
+install/
+log/
+
+__pycache__/
+*.pyc
